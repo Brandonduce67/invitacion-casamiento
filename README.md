@@ -2,7 +2,7 @@
 
 Sitio web de invitación interactiva con cuenta regresiva, información del evento, datos para regalos y confirmación de asistencia (RSVP) conectada a Google Sheets mediante Google Apps Script.
 
-🔗 **Demo en vivo:** [brandonduce67.github.io/TU-NUEVO-NOMBRE-DE-REPO/](https://brandonduce67.github.io/invitacion-casamiento/)
+🔗 **Demo en vivo:** [brandonduce67.github.io/invitacion-casamiento/](https://brandonduce67.github.io/invitacion-casamiento/)
 
 ## Características principales
 
